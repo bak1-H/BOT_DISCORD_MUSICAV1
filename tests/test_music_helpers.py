@@ -48,6 +48,7 @@ def test_song_embed_for_queued_song_without_details():
     ("Bad Bunny - Tusa (Official Video) [HD]", "bad bunny - tusa"),
     ("Karol G ft. Nicki Minaj - Tusa", "karol g"),
     ("Song   Name!!  ", "song name"),
+    ("BAD BUNNY - LA DROGA | EL ÚLTIMO TOUR DEL MUNDO [Visualizer]", "bad bunny - la droga"),
     ("", ""),
     (None, ""),
 ])

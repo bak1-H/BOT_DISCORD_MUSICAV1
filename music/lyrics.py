@@ -24,7 +24,7 @@ def clean_title_for_lyrics(title: str) -> str:
     for p in [
         r"\(.*?\)", r"\[.*?\]", r"official video", r"official audio",
         r"lyrics?", r"audio", r"video", r"hd", r"4k",
-        r"remastered?", r"feat\.?.*", r"ft\.?.*", r"- topic", r"•.*",
+        r"remastered?", r"feat\.?.*", r"ft\.?.*", r"- topic", r"•.*", r"\|.*",
     ]:
         title = re.sub(p, "", title)
     title = re.sub(r"[^\w\s\-]", "", title)
